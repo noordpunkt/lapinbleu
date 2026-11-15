@@ -629,6 +629,21 @@
         "The gelatin from the brown stock and the starch from the roux work together to create a silky, coating texture."
       ]
     },
+    "sauce-tomate": {
+      "title": "Tomato sauce",
+      "intro": "In Escoffier's system, tomato sauce is one of the great mother sauces. More structured than a simple home-style sauce, it combines tomatoes, aromatics, and slow cooking for a round, deep flavour.",
+      "steps": [
+        "Gently sauté onion and garlic in olive oil or a little fat, with an optional small aromatic garnish.",
+        "Add crushed or peeled tomatoes, a little tomato paste, bouquet garni, salt, and pepper.",
+        "Let it simmer over low heat for 30 to 45 minutes, stirring occasionally.",
+        "Blend or strain the sauce to the desired texture, then reduce further if too liquid.",
+        "Adjust seasoning at the end of cooking with a little sugar only if the acidity is too pronounced."
+      ],
+      "chemistry": [
+        "Slow cooking evaporates water from the tomatoes and concentrates natural glutamate, enhancing umami flavour.",
+        "The acidity of the tomato softens over time and with fat, resulting in a rounder sauce."
+      ]
+    },
     "passata": {
       "title": "Passata",
       "intro": "Passata means passed: the tomato goes through a sieve. Skin and seeds — the most acidic parts — come out. What remains is the pulp, thick. It is not crushed tomato. Italian passata, often San Marzano, is already almost a sauce.",

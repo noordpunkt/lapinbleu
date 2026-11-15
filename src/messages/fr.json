@@ -629,6 +629,21 @@
         "La gélatine du fond brun et l'amidon du roux travaillent ensemble pour produire une texture nappante et soyeuse."
       ]
     },
+    "sauce-tomate": {
+      "title": "Sauce tomate",
+      "intro": "Chez Escoffier, la sauce tomate fait partie des grandes sauces de base. Plus structurée qu'une simple sauce maison, elle combine tomate, aromates et cuisson lente pour une saveur ronde et profonde.",
+      "steps": [
+        "Faire revenir doucement oignon et ail dans de l'huile d'olive ou un peu de graisse, avec éventuellement une petite garniture aromatique.",
+        "Ajouter les tomates concassées ou pelées, un peu de concentré de tomate, bouquet garni, sel et poivre.",
+        "Laisser compoter à feu doux pendant 30 à 45 minutes en remuant de temps en temps.",
+        "Mixer ou passer la sauce selon la texture souhaitée, puis remettre à réduire si elle est trop liquide.",
+        "Rectifier l'assaisonnement en fin de cuisson avec un peu de sucre seulement si l'acidité est trop marquée."
+      ],
+      "chemistry": [
+        "La cuisson lente évapore l'eau des tomates et concentre le glutamate naturel, ce qui renforce la saveur umami.",
+        "L'acidité de la tomate s'adoucit avec le temps et avec la matière grasse, donnant une sauce plus ronde."
+      ]
+    },
     "passata": {
       "title": "Passata",
       "intro": "Passata veut dire passée : la tomate traverse un tamis. On écarte la peau et les pépins — les parties les plus acides — et il reste la pulpe, épaisse. Ce n'est pas une tomate concassée. La passata italienne, souvent de San Marzano, est déjà presque une sauce.",
