@@ -1,7 +1,6 @@
 {
   "coverTitle": "LE LAPIN BLEU",
   "nav": {
-    "cover": "Couverture",
     "chef": "Le Chef",
     "sommaire": "Sommaire",
     "page": "Page",
@@ -14,7 +13,6 @@
     "ariaLabel": "Table des matières"
   },
   "signpost": {
-    "index": "La table",
     "ariaLabel": "Repères des sections",
     "open": "Ouvrir le menu",
     "close": "Fermer les repères"
@@ -24,10 +22,8 @@
     "name": "Andres Buzzio",
     "heading": "Le Chef : Andres Buzzio",
     "paragraphs": [
-      "Andres Buzzio, chef autodidacte d'origine italienne et méditerranéenne. La cuisine est dans sa famille depuis des générations.",
-      "Cuisiner est un acte d'amour. Nous sommes artistes, et chaque assiette est une œuvre d'art.",
-      "Chef en France depuis 2022. Avant cela : la Catalogne, et la Toscane.",
-      "Ici, Le Lapin Bleu est ce manifeste : un livre de cuisine pour cuisiner autrement — avec précision, sans chichi, et avec amour."
+      "Andres Buzzio est un chef italo-argentin et autodidacte. La cuisine est dans sa famille depuis des générations. Ses racines italiennes viennent de Côme.",
+      "Il est chef en France depuis 2022, chez Les Collectionneurs à Nice. Avant cela : la Catalogne et la Toscane."
     ]
   },
   "sections": {
@@ -36,8 +32,13 @@
     "coupes": "Les coupes",
     "techniques": "Les techniques",
     "entrees": "Entrées",
-    "plats-principaux": "Plats principaux",
-    "desserts": "Les desserts"
+    "pates-risotti": "Pâtes et risotti",
+    "pains-croques": "Pains & croques",
+    "plats-resistance": "Plats de résistance",
+    "fromages": "Les fromages",
+    "desserts": "Les desserts",
+    "histoire": "L'histoire",
+    "conserves": "Les conserves"
   },
   "ingredientPage": {
     "howTo": "Comment le faire",
@@ -345,7 +346,7 @@
       "steps": [
         "Le mot : blanchir. Jaunes et sucre, jusqu'à pâle. Ce n'est pas un sabayon — ça, c'est au bain-marie, chaud. Ce n'est pas monter les blancs : la neige, ce sont les blancs.",
         "Le geste : verser le sucre d'un coup. Fouetter aussitôt. Posé, le sucre tire l'eau des jaunes par osmose — ça granule, « cuit ».",
-        "[Crème brûlée](creme-brulee), [crème caramel](creme-caramel), crème anglaise des [œufs à la neige](oeufs-a-la-neige) : juste assez pour mélanger, sans trop faire mousser. L'air ferait une crème trouée.",
+        "[Crème brûlée](creme-brulee), [crème caramel](creme-caramel), crème anglaise : juste assez pour mélanger, sans trop faire mousser. L'air ferait une crème trouée.",
         "[Tiramisu](tiramisu) : on pousse. Fouetter jusqu'à ce que le mélange blanchisse, mousse et tienne.",
         "Le ruban : lever le fouet. L'appareil retombe en nappe, lente. C'est assez."
       ],
@@ -571,6 +572,29 @@
         }
       ]
     },
+    "point-nappe": {
+      "title": "Le point nappé",
+      "intro": "Point nappé : la sauce enduit le dos de la cuillère. On incline. On trace une ligne du doigt. La ligne reste nette ; la sauce ne revient pas tout de suite. [Béchamel](sauce-bechamel), crème anglaise, sauces liées : le même geste.",
+      "steps": [
+        "Le mot : nappé. Napper, c'est couvrir. La sauce doit coller au dos de la cuillère, pas couler comme de l'eau.",
+        "Le geste : plonger la cuillère. Retirer. Incliner ou retourner légèrement. Le dos reste nappé d'une couche fine et uniforme.",
+        "Le doigt : tracer une ligne nette à travers la sauce. Si la ligne tient — bords nets, sans se refermer aussitôt — on est au point.",
+        "Trop liquide : la sauce fuit, la ligne disparaît. Trop épaisse : elle tient trop, pâteuse. Continuer à réduire, ou détendre.",
+        "Voir la [béchamel](sauce-bechamel), le [velouté](sauce-veloute), la [Mornay](sauce-mornay). Même test pour une crème anglaise."
+      ],
+      "chemistry": [
+        "L'amidon gonflé — [roux](roux), farine — ou les protéines coagulées d'une crème anglaise donnent la viscosité qui tient sur le métal.",
+        "À chaud, la sauce paraît plus fluide ; au point nappé chaud, elle nappera encore mieux une fois tiédie."
+      ],
+      "tip": {
+        "title": "La cuillère inversée",
+        "description": "Le dos de la cuillère, pas le creux. Une ligne du doigt. Si elle reste propre, c'est prêt.",
+        "steps": [
+          "Couche fine, uniforme, sur le dos.",
+          "Ligne nette : la sauce ne doit pas envahir le sillon tout de suite."
+        ]
+      }
+    },
     "sauce-bechamel": {
       "title": "Sauce béchamel",
       "intro": "L'une des cinq grandes sauces mères de la cuisine française, codifiées par Auguste Escoffier. La béchamel est une sauce blanche faite à partir d'un [roux blanc](roux) et de lait, souvent parfumée au clou de girofle ou à la muscade. La [sauce Mornay](sauce-mornay) part de là : Gruyère et moutarde, hors du feu.",
@@ -579,7 +603,7 @@
         "Faire chauffer 500 ml de lait à part jusqu'à environ 60 à 70 °C (idéalement autour de 65 °C). On peut l'infuser avec 1 ou 2 clous de girofle, puis filtrer.",
         "Verser le lait chaud progressivement sur le roux en fouettant pour éviter les grumeaux.",
         "Remettre sur feu doux et cuire quelques minutes jusqu'à épaississement, en remuant régulièrement.",
-        "Assaisonner de sel, poivre blanc et un peu de muscade. La sauce doit napper la cuillère."
+        "Assaisonner de sel, poivre blanc et un peu de muscade. La sauce doit napper la cuillère — voir le [point nappé](point-nappe)."
       ],
       "chemistry": [
         "L'amidon de la farine gonfle dans le lait chaud et épaissit la sauce ; le roux aide à répartir cet amidon de façon homogène.",
@@ -590,7 +614,7 @@
       "title": "Sauce Mornay",
       "intro": "La Mornay est une [béchamel](sauce-bechamel) au fromage. Ici, seulement du Gruyère et de la moutarde de Dijon. Pas de jaune d'œuf, pas de Parmesan, pas de muscade.",
       "steps": [
-        "Béchamel : un [roux blanc](roux), 50 g de [beurre](beurre) et 50 g de farine, 2 à 3 minutes sans coloration. Verser 500 ml de [lait](lait) chaud en fouettant. Cuire à feu doux jusqu'à ce que la sauce nappe la cuillère.",
+        "Béchamel : un [roux blanc](roux), 50 g de [beurre](beurre) et 50 g de farine, 2 à 3 minutes sans coloration. Verser 500 ml de [lait](lait) chaud en fouettant. Cuire à feu doux jusqu'au [point nappé](point-nappe).",
         "Gruyère : hors du feu, ajouter 80 g de Gruyère râpé. Fouetter jusqu'à ce qu'il fonde, sans remettre à bouillir.",
         "Moutarde : 1 cuillère à café de moutarde de Dijon. Mélanger. Rectifier le sel — le fromage et la moutarde salent déjà. Servir aussitôt."
       ],
@@ -627,21 +651,6 @@
       "chemistry": [
         "La coloration des légumes et du roux déclenche des [réactions de Maillard](reaction-maillard) qui donnent à l'espagnole sa profondeur aromatique.",
         "La gélatine du fond brun et l'amidon du roux travaillent ensemble pour produire une texture nappante et soyeuse."
-      ]
-    },
-    "sauce-tomate": {
-      "title": "Sauce tomate",
-      "intro": "Chez Escoffier, la sauce tomate fait partie des grandes sauces de base. Plus structurée qu'une simple sauce maison, elle combine tomate, aromates et cuisson lente pour une saveur ronde et profonde.",
-      "steps": [
-        "Faire revenir doucement oignon et ail dans de l'huile d'olive ou un peu de graisse, avec éventuellement une petite garniture aromatique.",
-        "Ajouter les tomates concassées ou pelées, un peu de concentré de tomate, bouquet garni, sel et poivre.",
-        "Laisser compoter à feu doux pendant 30 à 45 minutes en remuant de temps en temps.",
-        "Mixer ou passer la sauce selon la texture souhaitée, puis remettre à réduire si elle est trop liquide.",
-        "Rectifier l'assaisonnement en fin de cuisson avec un peu de sucre seulement si l'acidité est trop marquée."
-      ],
-      "chemistry": [
-        "La cuisson lente évapore l'eau des tomates et concentre le glutamate naturel, ce qui renforce la saveur umami.",
-        "L'acidité de la tomate s'adoucit avec le temps et avec la matière grasse, donnant une sauce plus ronde."
       ]
     },
     "passata": {
@@ -857,6 +866,61 @@
         }
       ]
     },
+    "pain-de-mie": {
+      "title": "Pain de mie",
+      "intro": "Pour un moule à pain de mie Exoglass Matfer (rectangulaire, sans couvercle ; ~500 g de farine). Formule au lait : mie blanche, moelleuse — celle du [croque-monsieur](croque-monsieur). Farine T45 ou T55 ; pas de semoule rimacinata.",
+      "steps": [
+        "Levure : délayer 10 à 12 g de levure fraîche (ou 4 à 5 g de levure sèche) dans 280 à 300 ml de lait entier tiède.",
+        "Pâte : mélanger 500 g de farine de blé T45 ou T55, 20 à 25 g de sucre et 8 à 10 g de sel. Ajouter le lait et la levure ; pétrir. Incorporer 40 à 50 g de beurre doux pommade ; pétrir jusqu'à une pâte lisse et élastique. Option : 1 œuf pour une mie plus riche — elle reste blanche.",
+        "Premier levain : filmer, laisser doubler à température ambiante.",
+        "Façonnage : dégazer, former un boudin à la longueur du moule. L'Exoglass est antiadhésif ; un film de beurre suffit. Cuire à découvert — ce moule n'a pas de couvercle.",
+        "Second levain : laisser pousser jusqu'à ~1 cm du bord.",
+        "Cuisson : four 180–190 °C, 30 à 40 min, à découvert. Le dessus dôme légèrement — forme honnête de ce moule ouvert.",
+        "Démouler, laisser refroidir sur grille avant de trancher."
+      ],
+      "chemistry": [
+        "Le lait hydrate et apporte lactose et protéines : mie plus blanche et plus tendre qu'à l'eau seule.",
+        "Le beurre enrobe le gluten : mie fine, croûte souple. La levure gonfle la pâte ; le four fixe la structure.",
+        "Farine T45/T55 (blé tendre) : mie blanche et moelleuse. La semola rimacinata (blé dur) jaunit et raffermit — à réserver aux pâtes."
+      ],
+      "tip": {
+        "title": "Moule et farine",
+        "description": "Moule à pain de mie Exoglass Matfer (rectangulaire, composite antiadhésif, sans couvercle), fabriqué en France. Lait pour la blancheur et le moelleux. Pas de semoule rimacinata — T45 ou T55 seulement.",
+        "steps": [
+          "Un film de beurre dans le moule si besoin ; cuire à découvert — le dessus dôme un peu.",
+          "Pour le [croque-monsieur](croque-monsieur) : trancher le lendemain, mie bien prise."
+        ]
+      }
+    },
+    "croque-monsieur": {
+      "title": "Croque-monsieur",
+      "intro": "Pour 2 personnes. Classique de café parisien : [pain de mie](pain-de-mie) beurré, jambon blanc, Gruyère, une nappe de [béchamel](sauce-bechamel), puis gratiné jusqu'à dorure. Apparu au début du XXe siècle ; la [croque-madame](croque-madame) n'est que lui, couronnée d'un œuf au plat.",
+      "steps": [
+        "Béchamel : préparer une [béchamel](sauce-bechamel) courte — 20 g de [beurre](beurre), 20 g de farine, 20 cl de [lait](lait) chaud. Cuire jusqu'à nappante. Saler, poivrer, une râpure de muscade. Réserver tiède.",
+        "Pain : 4 tranches de [pain de mie](pain-de-mie). Beurrer une face de chaque tranche. Sur les faces non beurrées, étaler une fine couche de béchamel.",
+        "Montage : sur deux tranches, poser une tranche de jambon blanc, puis du Gruyère râpé (ou Emmental). Refermer avec les deux autres tranches, côté beurré vers l'extérieur.",
+        "Cuisson : poêle à feu moyen, 2 à 3 minutes par face jusqu'à dorure, ou four 200 °C environ 10 minutes. Napper le dessus du reste de béchamel et de Gruyère ; gratiner 3 à 5 minutes jusqu'à bulles dorées.",
+        "Service : couper en deux en diagonale. Servir aussitôt — le croque attend mal."
+      ],
+      "chemistry": [
+        "Le beurre à l'extérieur dore le pain par [réaction de Maillard](reaction-maillard) ; à l'intérieur, la béchamel protège le pain du dessèchement et lie le fromage.",
+        "Le Gruyère fond sans trop huiler ; trop de fromage sans sauce, et le dessus brûle avant que le cœur soit chaud.",
+        "Une béchamel trop liquide fuit ; trop épaisse, elle ne gratine pas. Elle doit napper la cuillère."
+      ]
+    },
+    "croque-madame": {
+      "title": "Croque-madame",
+      "intro": "Pour 2 personnes. Même base que le [croque-monsieur](croque-monsieur) — [pain de mie](pain-de-mie), jambon, Gruyère, [béchamel](sauce-bechamel) — avec un œuf au plat sur le dessus. Le « madame » vient du chapeau que forme le jaune.",
+      "steps": [
+        "Croque : préparer deux [croques-monsieur](croque-monsieur) jusqu'à la dorure et le gratin. Les garder au chaud.",
+        "Œufs : dans une poêle beurrée à feu moyen-doux, casser 2 œufs. Cuire à l'œil — blanc pris, jaune encore coulant. Saler très peu.",
+        "Dressage : poser un œuf au plat sur chaque croque. Servir aussitôt, éventuellement avec une salade simple."
+      ],
+      "chemistry": [
+        "L'œuf au plat apporte gras et un coulant qui lie la bouchée ; trop cuit, le jaune se fige et perd son rôle de sauce.",
+        "Le croque doit être déjà chaud et gratiné : l'œuf ne doit que couronner, pas attendre sur un sandwich tiède."
+      ]
+    },
     "vol-au-vent-champignons-paris": {
       "title": "Vol-au-vent aux fruits de mer",
       "intro": "Vol-au-vent de la mer : gambas et moules, avec des vieires en option, dans une sauce à base d'échalote, beurre, vin blanc et crème fraîche.",
@@ -871,6 +935,32 @@
       "chemistry": [
         "La réduction du vin blanc concentre les arômes et équilibre l'iode des fruits de mer avec l'acidité.",
         "La crème fraîche apporte de la rondeur et lie la sauce ; le montage final au dernier moment évite de détremper la pâte feuilletée."
+      ]
+    },
+    "souffle-au-fromage": {
+      "title": "Soufflé au fromage",
+      "intro": "Pour 6 personnes — un moule à soufflé. Base crème-[lait](lait) liée à la fécule, Comté fondu, jaunes comme une pâtissière, blancs à moitié du poids de l'appareil. Moule beurré deux fois. Bain-marie. Servir aussitôt.",
+      "steps": [
+        "Four : 180 °C sans ventilation pour démarrer. Faire fondre 10 g de [beurre](beurre). Beurrer le moule de bas en haut, traits verticaux ; au frais ; recommencer. Ne plus toucher les bords.",
+        "Base : chauffer 30 cl de [crème](creme) et la moitié de 10 cl de lait. Délayer 30 g de fécule de maïs dans le lait restant ; incorporer. Ajouter 400 g de Comté râpé (Emmental à défaut) ; fondre doucement.",
+        "Jaunes : clarifier les œufs. Incorporer les jaunes hors du feu trop fort — esprit de crème pâtissière. Mixer jusqu'à lisse. Laisser tiédir.",
+        "Blancs : peser l'appareil ; monter en neige lente la moitié de ce poids en blancs (environ 300–350 g), trois pincées de sel — fermes, pas trop serrés.",
+        "Plier : d'abord un peu de blanc pour détendre la masse tiède, puis le reste à la maryse, en cherchant le centre. Ne pas trop travailler.",
+        "Cuisson : remplir le moule. Bain-marie, 200 °C, 35 min. Ne pas ouvrir. Servir aussitôt : le soufflé retombe."
+      ],
+      "chemistry": [
+        "La fécule lie crème et lait sans [roux](roux) : une base souple, assez ferme pour porter les blancs.",
+        "Les blancs à moitié du poids de l'appareil dosent l'air : trop peu, ça ne lève pas ; trop, la mousse casse.",
+        "Masse tiède et pliage au centre gardent les bulles. Le bain-marie cuit sans brusquer ; ouvrir le four trop tôt affaisse."
+      ],
+      "figuresTitle": "Le pas à pas",
+      "figures": [
+        { "caption": "Beurrer de bas en haut, traits verticaux. Au frais, puis une deuxième couche. Ne plus toucher les bords." },
+        { "caption": "Crème et lait, fécule délayée, Comté fondu doucement — pas de béchamel au [roux](roux)." },
+        { "caption": "Les jaunes, hors du feu trop fort : l'esprit d'une crème pâtissière. Mixer jusqu'à lisse." },
+        { "caption": "Blancs : moitié du poids de l'appareil, montés lentement, trois pincées de sel — fermes, pas trop serrés." },
+        { "caption": "Détendre d'abord, puis plier à la maryse en cherchant le centre. Masse tiède, pas froide." },
+        { "caption": "Bain-marie, 200 °C, 35 min. Ne pas ouvrir. Servir aussitôt." }
       ]
     },
     "amuse-bouche": {
@@ -921,7 +1011,7 @@
       ]
     },
     "carpaccio-dorade-salicorne": {
-      "title": "Carpaccio de dorade, zeste de citron et salicorne",
+      "title": "Carpaccio de dorade",
       "intro": "Pour 4 personnes. Carpaccio très frais de dorade, finement tranchée, assaisonné au zeste de citron, à l'huile d'olive extra vierge et terminé par de la salicorne pour une note marine et croquante.",
       "steps": [
         "Poisson : utiliser une dorade royale ou une daurade très fraîche. Lever les filets, retirer la peau et toutes les arêtes, puis couper la chair en tranches très fines, régulières et quasi transparentes.",
@@ -1088,7 +1178,7 @@
       ]
     },
     "magret-canard-coulis-framboises": {
-      "title": "Magret de canard, coulis de framboises",
+      "title": "Magret de canard et framboises",
       "intro": "Pour 4 personnes. Magret de canard servi rosé, tranché et nappé d'un coulis de framboises acidulé. Coulis : 300 g de framboises, 50 g de sucre, 1 cuillère à soupe de jus de citron, 1 cuillère à soupe d'eau si besoin.",
       "steps": [
         "Coulis de framboises : mixer 300 g de framboises fraîches ou surgelées avec 50 g de sucre et 1 cuillère à soupe de jus de citron jusqu'à obtenir une purée lisse. Passer au chinois pour retirer les graines. Ajuster la texture avec 1 cuillère à soupe d'eau si le coulis est trop épais ; réserver tiède.",
@@ -1139,7 +1229,7 @@
       ]
     },
     "risotto-safran-magret-canard-orange": {
-      "title": "Risotto au magret de canard à l'orange",
+      "title": "Risotto au magret de canard",
       "intro": "Pour 4 personnes. Risotto carnaroli au safran naturel, servi avec des tranches de magret de canard et une sauce à l'orange. L'assiette joue sur l'équilibre entre le gras du canard, la douceur crémeuse du risotto et la tension acidulée de l'orange.",
       "steps": [
         "Préparer la sauce à l'orange : faire fondre 100 g de sucre jusqu'à un caramel blond, puis ajouter progressivement 200 ml de jus d'orange fraîchement pressé. Laisser réduire doucement jusqu'à une texture nappante, puis ajouter un peu de zeste fin si souhaité.",
@@ -1246,39 +1336,6 @@
         "Un four très chaud et un temps court cuisent l'extérieur avant que le centre n'atteigne la température de prise."
       ]
     },
-    "oeufs-a-la-neige": {
-      "title": "Œufs à la neige",
-      "intro": "Pour 4 personnes. Grand classique : des îlots de blancs montés, pochés dans le lait, nagent sur une crème anglaise. Un filet de caramel. Le lait de pochage devient la crème. À préparer à l'avance : la crème au frais ; les neiges se pochent au dernier moment, ou se réservent tièdes.",
-      "steps": [
-        "Blancs : séparer 4 œufs très frais. Monter les 4 blancs en neige avec une pincée de sel. Ajouter progressivement 40 g de sucre (soit 2 cuillères à soupe). Fouetter jusqu'à ce qu'ils soient bien fermes : pour vérifier, retourner le saladier — les blancs ne doivent pas bouger.",
-        "Lait : aplatir une gousse de vanille, la fendre, gratter les grains. Chauffer 50 cl de lait avec les grains et la gousse, à 80–85 °C, à couvert. Le lait frémit, il ne bout pas.",
-        "Pocher : former des quenelles à deux cuillères, les glisser dans le lait. 2 minutes d'un côté, retourner, 2 minutes de l'autre. Elles gonflent. Les égoutter sur un linge. Le lait reste — c'est la base de la crème anglaise.",
-        "Crème anglaise : [blanchir les jaunes](blanchir-les-jaunes) — fouetter les 4 jaunes avec 60 g de sucre (soit 3 cuillères à soupe), sans trop faire mousser. Verser le lait chaud progressivement. Remettre sur feu doux jusqu'à 82–84 °C, nappant le dos de la cuillère. Ne pas bouillir — trop cuit, ça tranche. Passer au chinois. Refroidir.",
-        "Caramel : comme pour la [crème caramel](creme-caramel) — verser 2 cuillères à soupe d'eau (30 g) sur 80 g de sucre. Ne pas remuer. Blond ambré.",
-        "Service : nappe de crème anglaise froide, les neiges dessus, un filet de caramel. Amandes effilées grillées, si l'on veut."
-      ],
-      "chemistry": [
-        "Les protéines des blancs (ovalbumine) se dénaturent au fouet et emprisonnent l'air. Le sucre retient l'eau : une neige ferme.",
-        "À 80–85 °C, les protéines de surface coagulent : la mousse tient sans s'effondrer. À ébullition, les bulles éclatent.",
-        "Les jaunes, à 82–84 °C, lient le lait : lécithine, coagulation douce. Au-delà de 85 °C, ça tranche.",
-        "Le caramel, comme pour la crème caramel : le sucre poussé sans remuer. Un cristal relance toute la recristallisation."
-      ],
-      "figuresTitle": "Le pas à pas",
-      "figures": [
-        {
-          "caption": "Blancs fermes : une pincée de sel, 40 g de sucre progressivement. Le saladier retourné, ils ne bougent pas."
-        },
-        {
-          "caption": "Quenelles dans le lait à 80–85 °C. 2 minutes de chaque côté. Le lait ne bout pas ; il servira la crème anglaise."
-        },
-        {
-          "caption": "Jaunes et lait jusqu'à 82–84 °C : nappant le dos de la cuillère. Au-delà, ça tranche."
-        },
-        {
-          "caption": "Crème anglaise froide, les neiges dessus, un filet de caramel blond. Comme pour la crème caramel : ne pas remuer le sucre."
-        }
-      ]
-    },
     "pot-au-feu": {
       "title": "Pot-au-feu",
       "intro": "Pour 6 à 8 personnes. Grand classique de la cuisine bourgeoise française : viandes de bœuf (jarret, palette, poitrine) et os à moelle mijotés longuement avec carottes, poireaux, navets, céleri et oignons dans un bouillon aromatisé au bouquet garni. Cuisson lente de 3 à 4 heures pour obtenir des viandes fondantes et un bouillon riche. Traditionnellement servi avec les légumes et du pain, mais se marie aussi très bien avec des gnocchi pour une variation moderne.",
@@ -1308,10 +1365,10 @@
       "steps": [
         "Le nom : le 17 décembre 1864, au Théâtre des Variétés, La Belle Hélène fait salle comble. Ce n'est pas l'Hélène d'Homère — c'est la farce parisienne. Escoffier, encore jeune, donne au dessert le titre de l'opérette. La poire, la glace, le chocolat brûlant : trois températures, un seul geste.",
         "Poires : 4 Williams fermes, pas trop mûres. Peler en gardant la queue. Évider le cœur par la base. Citronner aussitôt — sans acide, elles noircissent.",
-        "Sirop : 1 litre d'eau, 200 g de sucre, 1 gousse de vanille fendue, le jus d'un demi-citron. Porter à frémissement.",
+        "Sirop : 600 ml d'eau, 300 g de sucre, 1 gousse de vanille fendue, le jus d'un citron. Porter à frémissement.",
         "Pocher : immerger les poires. 20 à 25 minutes, une lame s'enfonce, elles tiennent. Laisser refroidir dans le sirop — elles prennent la vanille.",
         "Sauce chocolat : fondre 120 g de chocolat noir 70 % avec 12 cl de crème fleurette et 1 cuillère du sirop, au bain-marie. Garder au chaud : elle doit arriver brûlante à table.",
-        "Service : poire égouttée, une boule de glace vanille à côté. Napper de chocolat devant l'invité. Amandes effilées grillées."
+        "Service : poire égouttée, une boule de glace vanille à côté. Napper de chocolat devant l'invité. Amandes effilées au four 5 minutes, jusqu'à juste dorées."
       ],
       "chemistry": [
         "Le citron freine la polyphénol oxydase : sans acide, la chair brunit à l'air.",
@@ -1329,6 +1386,52 @@
         {
           "caption": "Chocolat et crème au bain-marie. Brûlant à table, sur la glace : le chaud sur le froid."
         }
+      ]
+    },
+    "histoire-mayonnaise": {
+      "title": "La mayonnaise",
+      "intro": "L'histoire qu'on raconte. Pas une preuve. En 1756, la flotte française et les troupes du duc de Richelieu prennent Mahón, à Minorque. On ramène une sauce de jaune d'œuf et d'huile. On l'appelle mahonnaise, puis mayonnaise.",
+      "steps": [
+        "Le récit : guerre de Sept Ans. Mahón tombe. La sauce du port rentre en France avec les officiers. Le nom glisse : mahonnaise, mayonnaise.",
+        "Ce n'est pas une preuve. D'autres origines sont défendues. Moyeu : l'ancien mot français pour le jaune d'œuf. Bayonne : bayonnaise. Manier : le geste qui monte la sauce. Personne ne tranche.",
+        "La sauce de la maison se monte ici : [mayonnaise faite maison](mayonnaise-fait-maison). L'[aïoli](aioli) est la cousine provençale, à l'ail, au mortier."
+      ],
+      "chemistry": [
+        "C'est une émulsion : de l'huile dans de l'eau, tenue par le jaune. La lécithine se place entre les deux et empêche les gouttes de se rejoindre.",
+        "L'huile entre goutte à goutte au début. Les gouttes restent petites. Versée d'un coup, l'émulsion casse.",
+        "Elle tient, brillante, pâle. À Mahón, l'huile du pays est l'huile d'olive. On ne sait pas ce qu'il y avait dans le bol ce jour-là."
+      ]
+    },
+    "histoire-escoffier-brigade": {
+      "title": "Escoffier et la brigade de cuisine",
+      "intro": "Auguste Escoffier naît en 1846 à Villeneuve-Loubet, près de Nice. Vers treize ans, il entre apprenti chez son oncle, à Nice. Il travaille à Paris, puis comme cuisinier d'armée pendant la guerre de 1870. Avec César Ritz : le Savoy à Londres, en 1890 ; le Ritz à Paris, en 1898 ; le Carlton à Londres. Il écrit Le Guide culinaire (1903), Le Livre des menus (1912), Ma Cuisine (1934). Légion d'honneur en 1920. Il meurt en 1935, à Monte-Carlo.",
+      "steps": [
+        "Avant lui, un cuisinier mène un plat du début à la fin. Escoffier coupe le travail, sur le modèle de l'armée. Chaque poste fait une tâche. Le service va plus vite, et plus calme. Moins de cris. Moins d'alcool dans la cuisine.",
+        "Il raccourcit le menu. Il codifie les sauces mères, sur le socle de Carême : la [béchamel](sauce-bechamel), le [velouté](sauce-veloute), l'[espagnole](sauce-espagnole), la [hollandaise](sauce-hollandaise), et la sauce tomate.",
+        "La brigade : le chef de cuisine commande. Le sous-chef le seconde. Puis les postes — saucier, rôtisseur, grillardin, friturier, poissonnier, entremétier, potager, garde-manger, pâtissier. Le tournant remplace. Le commis apprend. Le plongeur lave. L'aboyeur, qu'on appelle aussi expéditeur, annonce les bons au passe."
+      ],
+      "chemistry": [
+        "Un poste, une tâche. Le plat avance de main en main, dans l'ordre du feu : potager, saucier, rôtisseur, gril, poisson, puis le passe.",
+        "Le chef ne fait pas tout. Il tient le rythme, le goût, l'envoi.",
+        "Moins de va-et-vient, moins de cris : chacun sait ce qu'il a dans les mains."
+      ],
+      "figuresTitle": "La brigade",
+      "figures": [
+        { "caption": "Chef de cuisine. Il commande la brigade. La toque la plus haute : le dernier mot sur le goût et l'envoi." },
+        { "caption": "Sous-chef. Il seconde le chef. Il tient un poste, ou le passe, quand il le faut." },
+        { "caption": "Saucier. Sauces et sautés. Souvent le poste le plus proche du chef." },
+        { "caption": "Rôtisseur. Les rôtis, et, dans bien des brigades, les braisés." },
+        { "caption": "Grillardin. Le gril. Viandes et poissons marqués au feu vif." },
+        { "caption": "Friturier. La friture. Le panier sort dès que c'est doré." },
+        { "caption": "Poissonnier. Le poisson : court-bouillon, pochage, sauces de poisson." },
+        { "caption": "Entremétier. Légumes, œufs, féculents. Ce qui accompagne." },
+        { "caption": "Potager. Les soupes et les potages." },
+        { "caption": "Garde-manger. Le froid : terrines, salades, dressages froids." },
+        { "caption": "Pâtissier. Pâtisserie et desserts, un peu à part de la brigade chaude." },
+        { "caption": "Tournant. Il remplace les autres. Il doit tenir plusieurs postes." },
+        { "caption": "Commis. Le jeune cuisinier. Il apprend un poste, il prépare, il seconde." },
+        { "caption": "Plongeur. La plonge. Casseroles et assiettes : sans lui, le reste s'arrête." },
+        { "caption": "Aboyeur. Il annonce les bons au passe. À l'époque d'Escoffier, on dit aussi expéditeur." }
       ]
     },
     "cavatelli-pesto": {
@@ -1415,7 +1518,7 @@
       "title": "Linguine ai frutti di mare",
       "intro": "Pour 4 personnes. Linguine trafilées au bronze, 2 noix de Saint-Jacques et 3 crevettes par personne, des poulpettes. Sauce : [passata](passata) montée sur un bisque de crevettes. Pas de Parmigiano — on finit au pan grattato. Plat ovale — cuivre ou inox — cuisson et présentation.",
       "steps": [
-        "Fruits de mer : 8 noix de Saint-Jacques (2 par personne), 12 crevettes (3 par personne), 300 g de poulpettes. Décortiquer les crevettes en gardant têtes et carapaces pour le bisque — comme pour les [crevettes provençales](gambas-provencales-pastis) ; retirer la veine. Éponger les Saint-Jacques. Rincer les poulpettes, les sécher.",
+        "Fruits de mer : 8 noix de Saint-Jacques (2 par personne), 12 crevettes (3 par personne), 300 g de poulpettes. Décortiquer les crevettes en gardant têtes et carapaces pour le bisque — comme pour les [crevettes provençales au pastis](gambas-provencales-pastis) ; retirer la veine. Éponger les Saint-Jacques. Rincer les poulpettes, les sécher.",
         "Bisque : dans une casserole, [huile d'olive](huile), têtes et carapaces 3 à 4 minutes à feu moyen. 1 échalote, 1 gousse d'ail. Mouiller avec 40 cl d'eau. Frémir 15 à 20 minutes. Filtrer en pressant bien — on veut un jus iodé, nappant.",
         "Pan grattato : 60 g de chapelure de pain sec. Poêle sèche ou avec 1 cuillère à soupe d'huile d'olive, feu moyen, jusqu'à dorée et croustillante. Réserver — pas de Parmigiano.",
         "Saisie : plat ovale de 35 cm, cuivre ou inox, ou sauteuse. Huile d'olive bien chaude, 2 gousses d'ail émincées, 30 secondes. Saint-Jacques 1 minute par face, crevettes 1 minute par face, poulpettes 2 à 3 minutes. Réserver.",
@@ -1507,6 +1610,24 @@
         }
       ]
     },
+    "risotto-noix-saint-jacques": {
+      "title": "Risotto aux noix de Saint-Jacques",
+      "intro": "Pour 4 personnes. Risotto carnaroli au vin blanc, mouillé d'un bouillon végétal — carottes, oignons, laurier, romarin —, garni de noix de Saint-Jacques juste saisies. Deux noix par personne.",
+      "steps": [
+        "Saint-Jacques : 8 noix (2 par personne). Retirer le petit muscle latéral. S'il reste du corail, le détacher et le réserver. Éponger très soigneusement. Voir les [ravioli aux Saint-Jacques](ravioli-saint-jacques).",
+        "Bouillon végétal : 1,2 litre d'eau, 2 carottes, 1 oignon, 1 feuille de laurier, 1 brin de romarin, poivre et sel. Frémir 20 minutes, filtrer. Garder bien chaud.",
+        "Risotto : faire suer 1 [échalote émincée](emincer) dans un filet d'[huile d'olive](huile). Ajouter 400 g de riz carnaroli, nacrer 1 à 2 minutes. Déglacer avec 12 cl de vin blanc sec, jusqu'à absorption.",
+        "Cuisson : mouiller progressivement avec le bouillon chaud, louche après louche, en remuant. 18 à 20 minutes au total — riz fondant, encore légèrement al dente.",
+        "Saisie : poêle très chaude, un filet d'huile. Les noix, 1 minute par face, juste prises et dorées. Saler, poivrer. Le corail, s'il y en a, 20 secondes à la fin.",
+        "Finition : hors du feu, monter avec 60 g de beurre français froid en morceaux et 40 g de Parmigiano Reggiano râpé — assez pour lier, pas assez pour couvrir l'iode. Zeste d'un citron, sel, poivre blanc.",
+        "Dressage : le risotto, les noix dessus, un peu de persil plat ciselé. Servir tout de suite."
+      ],
+      "chemistry": [
+        "La noix rend son eau dès qu'elle dépasse une minute par face : elle se ramasse et perd son sucré.",
+        "Éponger avant la poêle chaude : l'eau de surface empêche la [réaction de Maillard](reaction-maillard).",
+        "Le riz carnaroli libère son amidon ; le beurre, hors du feu, forme l'émulsion. Le fromage reste discret pour ne pas masquer la Saint-Jacques."
+      ]
+    },
     "risotto-aux-truffes": {
       "title": "Risotto aux truffes",
       "intro": "Pour 4 personnes. Risotto carnaroli monté au beurre et au Parmigiano Reggiano, parfumé à la truffe noire. La truffe entre hors du feu — râpée ou en lamelles — pour garder son parfum volatil.",
@@ -1541,7 +1662,7 @@
       ]
     },
     "gambas-provencales-pastis": {
-      "title": "Crevettes Provençales",
+      "title": "Crevettes provençales au pastis",
       "intro": "Pour 4 personnes. Quatre gambas très grosses — calibre langoustine — par assiette, tête et queue, cuites à l'ail, au persil et au pastis. À côté : pommes grenaille coupées en deux, bien cuites, 4 minutes par face dans la sauteuse, huile d'olive extra vierge bien chaude. Tomates cerises avec leurs feuilles. Dressage minimal.",
       "steps": [
         "Grenaille : laver 8 à 12 petites pommes grenaille, les couper en deux. Sauteuse bien chaude, huile d'olive extra vierge. Poser les moitiés à plat, 4 minutes par face, jusqu'à bien cuites et dorées. Saler. Réserver.",
@@ -1933,6 +2054,58 @@
         "La graisse du foie gras fond partiellement à la cuisson et parfume la viande et la sauce, en apportant une grande richesse aromatique.",
         "La réduction du madère concentre les sucres et les arômes du vin, donnant une sauce sirupeuse et intense."
       ]
+    },
+    "conserves-aubergines": {
+      "title": "Aubergines à la vinaigrette",
+      "intro": "Pour 4 personnes. Aubergines grillées ou sautées, nappées d'une vinaigrette — huile d'olive, vinaigre, ail, herbes. Plat du jour, au frais. On peut les serrer dans un bocal terrine Le Parfait Super 250 ml pour deux ou trois jours au réfrigérateur — ce n'est pas une conserve longue.",
+      "steps": [
+        "Ingrédients : 800 g à 1 kg d'aubergines fermes, huile d'olive, vinaigre de vin, moutarde (facultatif), ail, sel, poivre, herbes fraîches — persil, basilic ou menthe. Un ou deux bocaux terrine Le Parfait Super 250 ml si on garde au frais.",
+        "Couper les aubergines en tranches d'un centimètre, ou en cubes. Saler légèrement, laisser dégorger dix minutes, éponger.",
+        "Les griller ou les faire sauter à l'huile d'olive jusqu'à ce qu'elles soient dorées et tendres.",
+        "Vinaigrette : émulsionner huile d'olive et vinaigre — trois pour un —, une pointe de moutarde si on veut, ail haché, sel, poivre.",
+        "Napper les aubergines encore tièdes. Parsemer d'herbes ciselées. Goûter.",
+        "Servir aussitôt, ou serrer dans le bocal Le Parfait et garder au réfrigérateur deux ou trois jours."
+      ],
+      "chemistry": [
+        "La chaleur fait fondre la chair ; la vinaigrette acide la tient et la parfume.",
+        "L'huile porte l'ail et les herbes ; le vinaigre coupe le gras de l'aubergine.",
+        "Au frais seulement : pas de stérilisation, pas de garde longue."
+      ],
+      "tip": {
+        "title": "Mémoire : tièdes",
+        "description": "Assaisonner tiède : la chair boit la vinaigrette. Froides, elles n'en prennent presque rien.",
+        "steps": [
+          "Ne pas noyer — juste napper.",
+          "Herbes à la fin, pour qu'elles restent nettes.",
+          "Au bocal, toujours au réfrigérateur."
+        ]
+      }
+    },
+    "conserves-piments-rouges": {
+      "title": "Piments rouges",
+      "intro": "Piments rouges grillés, pelés, à l'huile d'olive. Pour 2 ou 3 bocaux terrine Le Parfait Super 250 ml.",
+      "steps": [
+        "Ingrédients : 1 à 1,5 kg de piments rouges charnus, huile d'olive, ail, thym ou laurier (facultatif). Bocaux terrine Le Parfait Super 250 ml propres et secs, rondelles neuves.",
+        "Griller à la flamme, au gril ou au four très chaud jusqu'à ce que la peau noircisse et se boursoufle de partout.",
+        "Les glisser aussitôt dans un saladier, couvrir. Laisser reposer dix à quinze minutes : la vapeur détache la peau.",
+        "Peler le brûlé, ôter pédoncule et graines. Couper en lamelles ou laisser en gros morceaux.",
+        "Au fond de chaque bocal : un filet d'huile, une gousse d'ail, un brin de thym ou une feuille de laurier. Serrer les piments, couvrir d'huile jusqu'à chasser l'air. Fermer le clip Le Parfait, rondelle bien placée.",
+        "Au réfrigérateur, toujours sous l'huile. Sans stérilisation à l'eau : consommer dans les deux à trois semaines une fois ouvert — et assez vite même fermé."
+      ],
+      "chemistry": [
+        "La peau noircie se détache : on jette le brûlé, on garde la chair fondante.",
+        "L'huile barre l'air ; elle ne stérilise pas. Sans bain-marie, la conserve reste fragile — froid et couverture d'huile sont la règle.",
+        "Ail et herbes parfument ; ils n'allongent pas la garde."
+      ],
+      "tip": {
+        "title": "Mémoire : sous l'huile",
+        "description": "Dès qu'un morceau émerge, il s'oxyde et se gâte. Toujours un doigt d'huile au-dessus.",
+        "steps": [
+          "Après chaque service, recomposer la nappe d'huile.",
+          "Garder au frais, à l'abri de la lumière.",
+          "Si l'odeur doute ou l'huile trouble : jeter."
+        ]
+      }
     }
   }
 }

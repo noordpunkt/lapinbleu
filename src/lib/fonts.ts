@@ -39,3 +39,10 @@ export const bodoniBold = localFont({
   variable: "--font-bodoni-bold",
   display: "swap",
 });
+
+/** AB Chanel Couture Regular, same file as the « Andres et Ieva » wedding site (cover button + uppercase menu) */
+export const chanelCouture = localFont({
+  src: "../../public/fonts/ab-chanel-couture-regular.ttf",
+  variable: "--font-chanel-couture",
+  display: "swap",
+});

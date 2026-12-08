@@ -7,8 +7,13 @@ export const SECTION_GROUND: Partial<Record<SectionId, string>> = {
   coupes: "#c1b6df",
   techniques: "#c1b6df",
   entrees: "#efeeeb",
-  "plats-principaux": "#adc3e4",
+  "pates-risotti": "#adc3e4",
+  "pains-croques": "#adc3e4",
+  "plats-resistance": "#adc3e4",
+  fromages: "#efeeeb",
   desserts: "#f0b0ae",
+  histoire: "#a4ced0",
+  conserves: "#efeeeb",
 };
 
 export const SECTION_SHELL: Partial<Record<SectionId, string>> = {
@@ -17,8 +22,13 @@ export const SECTION_SHELL: Partial<Record<SectionId, string>> = {
   coupes: "piano-shell",
   techniques: "piano-shell",
   entrees: "entrees-shell",
-  "plats-principaux": "plats-shell",
+  "pates-risotti": "pasta-shell",
+  "pains-croques": "pasta-shell",
+  "plats-resistance": "plats-shell",
+  fromages: "fromages-shell",
   desserts: "desserts-shell",
+  histoire: "sauce-shell",
+  conserves: "entrees-shell",
 };
 
 export function getSectionShell(sectionId: SectionId): string | null {

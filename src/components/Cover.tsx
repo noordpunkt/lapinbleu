@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { apercu, bodoniBook } from "@/lib/fonts";
+import { apercu, bodoniBook, chanelCouture } from "@/lib/fonts";
 import type { Locale } from "@/lib/i18n";
 
 const COVER_BG = "#081af6";
@@ -38,13 +38,13 @@ export function Cover({ lang, title }: { lang: Locale; title: string }) {
       </div>
       <div className="relative z-10 pb-10 md:pb-12 flex flex-col items-center">
         <Link
-          href={`/${lang}/chef`}
+          href={`/${lang}/sommaire`}
           aria-label={
             lang === "fr"
               ? "Commencer Le Lapin Bleu"
               : "Start Le Lapin Bleu"
           }
-          className={`inline-flex items-center justify-center border border-white bg-white px-5 py-2 ${smallType} text-[#081af6] transition-opacity duration-200 hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-4 focus-visible:ring-offset-[#081af6]`}
+          className={`${chanelCouture.className} uppercase inline-flex items-center justify-center border border-black bg-black px-[22px] py-[15px] md:px-[31px] md:py-[19px] text-[11px] md:text-[17px] font-normal leading-none tracking-[0.14em] text-white transition-opacity duration-200 hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80 focus-visible:ring-offset-4 focus-visible:ring-offset-[#081af6]`}
         >
           {ctaLabel}
         </Link>

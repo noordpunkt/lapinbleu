@@ -2,9 +2,8 @@
 
 import { useEffect, useId, useState } from "react";
 import Link from "next/link";
-import { bodoniBook } from "@/lib/fonts";
-import type { SectionId } from "@/data/ingredients";
-import { SECTION_GROUND } from "@/lib/section-theme";
+import { usePathname } from "next/navigation";
+import { chanelCouture } from "@/lib/fonts";
 
 export type CoverNavLink = {
   href: string;
@@ -12,54 +11,46 @@ export type CoverNavLink = {
   current: boolean;
 };
 
-export type CoverNavGroup = {
-  id: string;
-  label: string;
-  href: string;
-  current: boolean;
-  items: CoverNavLink[];
-};
-
 type CoverNavProps = {
   lang: string;
   menuLabel: string;
   closeLabel: string;
+  chef: CoverNavLink;
+  menu: CoverNavLink;
   frHref: string;
   enHref: string;
   currentLang: "fr" | "en";
   darkBackground?: boolean;
-  front: CoverNavLink[];
-  groups: CoverNavGroup[];
 };
 
-type Panel = "root" | "book";
-
-const bigLink = `${bodoniBook.className} font-normal text-[clamp(3.5rem,12vw,6.5rem)] leading-none`;
+const bigLink = `${chanelCouture.className} uppercase font-normal tracking-[0.12em] whitespace-nowrap text-[clamp(2.25rem,10vw,6.5rem)] leading-none`;
 
 export function CoverNav({
   lang,
   menuLabel,
   closeLabel,
+  chef,
+  menu,
   frHref,
   enHref,
   currentLang,
   darkBackground,
-  front,
-  groups,
 }: CoverNavProps) {
   const [open, setOpen] = useState(false);
-  const [panel, setPanel] = useState<Panel>("root");
   const [atTop, setAtTop] = useState(true);
   const panelId = useId();
+  const pathname = usePathname();
   const headerShown = open || atTop;
+
+  // Always start closed on a new page, and close whenever the route changes.
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
 
   useEffect(() => {
     if (!open) return;
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        if (panel === "book") setPanel("root");
-        else setOpen(false);
-      }
+      if (event.key === "Escape") setOpen(false);
     };
     document.addEventListener("keydown", onKey);
     const previousOverflow = document.body.style.overflow;
@@ -68,10 +59,6 @@ export function CoverNav({
       document.removeEventListener("keydown", onKey);
       document.body.style.overflow = previousOverflow;
     };
-  }, [open, panel]);
-
-  useEffect(() => {
-    if (!open) setPanel("root");
   }, [open]);
 
   useEffect(() => {
@@ -107,16 +94,20 @@ export function CoverNav({
             aria-expanded={open}
             aria-controls={panelId}
           >
-            <span
-              className={`block h-px w-6 transition-transform duration-300 ${
-                logoOnDark ? "bg-white" : "bg-black"
-              } ${open ? "translate-y-[4px] rotate-45" : ""}`}
-            />
-            <span
-              className={`block h-px w-6 transition-transform duration-300 ${
-                logoOnDark ? "bg-white" : "bg-black"
-              } ${open ? "-translate-y-[4px] -rotate-45" : ""}`}
-            />
+            <span aria-hidden className="flex w-6 flex-col items-start gap-[7px]">
+              <span
+                className={`block h-px w-full transition-transform duration-300 ${
+                  logoOnDark ? "bg-white" : "bg-black"
+                } ${open ? "translate-y-[4px] rotate-45" : ""}`}
+              />
+              <span
+                className={`block h-px transition-[transform,width] duration-300 ${
+                  open ? "w-full" : "w-[60%]"
+                } ${logoOnDark ? "bg-white" : "bg-black"} ${
+                  open ? "-translate-y-[4px] -rotate-45" : ""
+                }`}
+              />
+            </span>
           </button>
         </div>
       </header>
@@ -129,28 +120,27 @@ export function CoverNav({
         style={{ backgroundColor: "rgba(0, 0, 0, 0.92)" }}
         aria-hidden={!open}
       >
-        {panel === "root" ? (
-          <nav
-            className="flex h-full w-full flex-col items-center justify-center gap-8 px-8 md:gap-10"
-            aria-label={menuLabel}
+        <nav
+          className="flex h-full w-full flex-col items-center justify-center gap-8 px-8 md:gap-10"
+          aria-label={menuLabel}
+        >
+          <Link
+            href={chef.href}
+            onClick={() => setOpen(false)}
+            aria-current={chef.current ? "page" : undefined}
+            className={`${bigLink} text-white transition-colors duration-200 hover:text-[#081af6] focus-visible:text-[#081af6] focus-visible:outline-none`}
           >
-            <button
-              type="button"
-              onClick={() => setPanel("book")}
-              className={`${bigLink} text-white opacity-90 transition-opacity duration-200 hover:opacity-100`}
-            >
-              LE MENU
-            </button>
-            <Link
-              href={frHref}
-              onClick={() => setOpen(false)}
-              aria-current={currentLang === "fr" ? "true" : undefined}
-              className={`${bigLink} text-white transition-opacity duration-200 ${
-                currentLang === "fr" ? "opacity-100" : "opacity-45 hover:opacity-80"
-              }`}
-            >
-              FR
-            </Link>
+            {chef.label}
+          </Link>
+          <Link
+            href={menu.href}
+            onClick={() => setOpen(false)}
+            aria-current={menu.current ? "page" : undefined}
+            className={`${bigLink} text-white transition-colors duration-200 hover:text-[#081af6] focus-visible:text-[#081af6] focus-visible:outline-none`}
+          >
+            {menu.label}
+          </Link>
+          <div className="flex items-center justify-center gap-6 md:gap-8">
             <Link
               href={enHref}
               onClick={() => setOpen(false)}
@@ -161,83 +151,19 @@ export function CoverNav({
             >
               EN
             </Link>
-          </nav>
-        ) : (
-          <nav
-            aria-label={menuLabel}
-            className="h-full overflow-y-auto px-6 pt-28 pb-16 text-white md:px-12"
-          >
-            <button
-              type="button"
-              onClick={() => setPanel("root")}
-              className={`${bodoniBook.className} mb-10 font-normal text-[clamp(1.25rem,3vw,1.75rem)] leading-none text-white/70 uppercase transition-opacity hover:text-white`}
+            <span aria-hidden className="block h-[clamp(2.5rem,8vw,4.5rem)] w-px bg-white/50" />
+            <Link
+              href={frHref}
+              onClick={() => setOpen(false)}
+              aria-current={currentLang === "fr" ? "true" : undefined}
+              className={`${bigLink} text-white transition-opacity duration-200 ${
+                currentLang === "fr" ? "opacity-100" : "opacity-45 hover:opacity-80"
+              }`}
             >
-              ← LE MENU
-            </button>
-            <ul className="mb-12 flex flex-col gap-5 sm:flex-row sm:flex-wrap sm:gap-x-10 sm:gap-y-4">
-              {front.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    aria-current={item.current ? "page" : undefined}
-                    onClick={() => setOpen(false)}
-                    className={`${bodoniBook.className} font-normal text-[clamp(1.75rem,5vw,2.75rem)] leading-none no-underline transition-opacity ${
-                      item.current ? "text-white opacity-100" : "text-white opacity-45 hover:opacity-80"
-                    }`}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <div className="mx-auto w-full max-w-4xl space-y-12">
-              {groups.map((group) => {
-                const swatch = SECTION_GROUND[group.id as SectionId];
-                return (
-                <section key={group.id}>
-                  <h2
-                    className={`${bodoniBook.className} mb-5 flex items-center gap-3 font-normal text-[clamp(1.5rem,4vw,2.25rem)] leading-none text-white uppercase`}
-                  >
-                    {swatch ? (
-                      <span
-                        className="inline-block h-[0.55em] w-[0.55em] shrink-0 border border-white/35"
-                        style={{ backgroundColor: swatch }}
-                        aria-hidden
-                      />
-                    ) : null}
-                    <Link
-                      href={group.href}
-                      aria-current={group.current ? "page" : undefined}
-                      onClick={() => setOpen(false)}
-                      className="text-white no-underline opacity-90 transition-opacity hover:opacity-100"
-                    >
-                      {group.label}
-                    </Link>
-                  </h2>
-                  <ul className="space-y-3">
-                    {group.items.map((item) => (
-                      <li key={item.href}>
-                        <Link
-                          href={item.href}
-                          aria-current={item.current ? "page" : undefined}
-                          onClick={() => setOpen(false)}
-                          className={`${bodoniBook.className} font-normal text-[clamp(1.05rem,2.4vw,1.35rem)] leading-snug no-underline transition-opacity ${
-                            item.current
-                              ? "text-white opacity-100"
-                              : "text-white opacity-45 hover:opacity-80"
-                          }`}
-                        >
-                          {item.label}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </section>
-                );
-              })}
-            </div>
-          </nav>
-        )}
+              FR
+            </Link>
+          </div>
+        </nav>
       </div>
     </>
   );

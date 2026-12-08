@@ -1,7 +1,6 @@
 {
   "coverTitle": "LE LAPIN BLEU",
   "nav": {
-    "cover": "Cover",
     "chef": "The Chef",
     "sommaire": "Table of contents",
     "page": "Page",
@@ -14,7 +13,6 @@
     "ariaLabel": "Table of contents"
   },
   "signpost": {
-    "index": "Index",
     "ariaLabel": "Section guide",
     "open": "Open menu",
     "close": "Close menu"
@@ -24,10 +22,8 @@
     "name": "Andres Buzzio",
     "heading": "The Chef: Andres Buzzio",
     "paragraphs": [
-      "Andres Buzzio, a self-taught chef of Italian and Mediterranean origins. Cooking has been in his family for generations.",
-      "Cooking is an act of love. We are artists, and every plate is an œuvre d'art.",
-      "A chef in France since 2022. Before that: Catalonia, and Tuscany.",
-      "Here, Le Lapin Bleu is that manifesto: a cookbook for cooking differently — with precision, without fuss, and with love."
+      "Andres Buzzio is a self-taught Italian-Argentine chef. Cooking has been in his family for generations. His Italian roots are from Como.",
+      "He has been a chef in France since 2022, with Les Collectionneurs in Nice. Before that: Catalonia and Tuscany."
     ]
   },
   "sections": {
@@ -36,8 +32,13 @@
     "coupes": "Cuts",
     "techniques": "Techniques",
     "entrees": "Starters",
-    "plats-principaux": "Main dishes",
-    "desserts": "Desserts"
+    "pates-risotti": "Pasta & risotto",
+    "pains-croques": "Breads & croques",
+    "plats-resistance": "Main courses",
+    "fromages": "Cheeses",
+    "desserts": "Desserts",
+    "histoire": "History",
+    "conserves": "Preserves"
   },
   "ingredientPage": {
     "howTo": "How to do it",
@@ -345,7 +346,7 @@
       "steps": [
         "The word: blanchir. Yolks and sugar, until pale. This is not a sabayon — that is over a bain-marie, hot. This is not whipping whites: snow is the whites.",
         "The gesture: pour the sugar all at once. Whisk at once. Left sitting, the sugar draws water from the yolks by osmosis — it turns grainy, « cooks ».",
-        "[Crème brûlée](creme-brulee), [crème caramel](creme-caramel), crème anglaise of the [œufs à la neige](oeufs-a-la-neige): just enough to combine, without adding much air. Air would make a holey custard.",
+        "[Crème brûlée](creme-brulee), [crème caramel](creme-caramel), crème anglaise: just enough to combine, without adding much air. Air would make a holey custard.",
         "[Tiramisu](tiramisu): one pushes. Whisk until the mixture pales, mousses and holds.",
         "The ribbon: lift the whisk. The batter falls back in a slow sheet. That is enough."
       ],
@@ -571,6 +572,29 @@
         }
       ]
     },
+    "point-nappe": {
+      "title": "The nappé stage",
+      "intro": "Nappé stage: the sauce coats the back of a spoon. Tilt it. Draw a line with the fingertip. The line stays clean; the sauce does not flood back at once. [Béchamel](sauce-bechamel), crème anglaise, thickened sauces: the same gesture.",
+      "steps": [
+        "The word: nappé. To napper is to cover. The sauce must cling to the back of the spoon, not run like water.",
+        "The gesture: dip the spoon. Lift. Tilt or turn it slightly. The back stays coated in a thin, even layer.",
+        "The finger: draw a clean line through the sauce. If the line holds — sharp edges, without closing at once — you are at the point.",
+        "Too thin: the sauce runs, the line vanishes. Too thick: it holds too much, pasty. Keep reducing, or loosen it.",
+        "See [béchamel](sauce-bechamel), [velouté](sauce-veloute), [Mornay](sauce-mornay). The same test for a crème anglaise."
+      ],
+      "chemistry": [
+        "Swollen starch — [roux](roux), flour — or the coagulated proteins of a crème anglaise give the viscosity that holds on metal.",
+        "Hot, the sauce looks more fluid; at a hot nappé point, it will coat even better once slightly cooled."
+      ],
+      "tip": {
+        "title": "The inverted spoon",
+        "description": "The back of the spoon, not the hollow. One finger line. If it stays clean, it is ready.",
+        "steps": [
+          "A thin, even coat on the back.",
+          "A clean line: the sauce must not flood the furrow at once."
+        ]
+      }
+    },
     "sauce-bechamel": {
       "title": "Bechamel sauce",
       "intro": "One of the five great mother sauces of French cuisine, codified by Auguste Escoffier. Béchamel is a white sauce made from a [white roux](roux) and milk, often scented with clove or nutmeg. [Mornay sauce](sauce-mornay) starts from here: Gruyère and mustard, off the heat.",
@@ -579,7 +603,7 @@
         "Heat 500 ml milk separately to about 60 to 70 °C (ideally around 65 °C). You can infuse it with 1 or 2 cloves, then strain it.",
         "Gradually pour the hot milk into the roux while whisking to avoid lumps.",
         "Return to low heat and cook for a few minutes until thickened, stirring regularly.",
-        "Season with salt, white pepper, and a little nutmeg. The sauce should coat the back of a spoon."
+        "Season with salt, white pepper, and a little nutmeg. The sauce should coat the spoon — see the [nappé stage](point-nappe)."
       ],
       "chemistry": [
         "The starch in the flour swells in the hot milk and thickens the sauce; the roux helps distribute that starch evenly.",
@@ -590,7 +614,7 @@
       "title": "Mornay sauce",
       "intro": "Mornay is a [béchamel](sauce-bechamel) finished with cheese. Here, only Gruyère and Dijon mustard. No egg yolk, no Parmesan, no nutmeg.",
       "steps": [
-        "Béchamel: a [white roux](roux), 50 g [butter](beurre) and 50 g flour, 2 to 3 minutes without colour. Whisk in 500 ml hot [milk](lait). Cook over low heat until the sauce coats a spoon.",
+        "Béchamel: a [white roux](roux), 50 g [butter](beurre) and 50 g flour, 2 to 3 minutes without colour. Whisk in 500 ml hot [milk](lait). Cook over low heat to the [nappé stage](point-nappe).",
         "Gruyère: off the heat, add 80 g grated Gruyère. Whisk until it melts. Do not let it boil again.",
         "Mustard: 1 teaspoon Dijon mustard. Stir. Adjust the salt — the cheese and the mustard are already salty. Serve at once."
       ],
@@ -627,21 +651,6 @@
       "chemistry": [
         "Browning the vegetables and roux triggers [Maillard reactions](reaction-maillard) that give espagnole its deep savoury aroma.",
         "The gelatin from the brown stock and the starch from the roux work together to create a silky, coating texture."
-      ]
-    },
-    "sauce-tomate": {
-      "title": "Tomato sauce",
-      "intro": "In Escoffier's system, tomato sauce is one of the great mother sauces. More structured than a simple home-style sauce, it combines tomatoes, aromatics, and slow cooking for a round, deep flavour.",
-      "steps": [
-        "Gently sauté onion and garlic in olive oil or a little fat, with an optional small aromatic garnish.",
-        "Add crushed or peeled tomatoes, a little tomato paste, bouquet garni, salt, and pepper.",
-        "Let it simmer over low heat for 30 to 45 minutes, stirring occasionally.",
-        "Blend or strain the sauce to the desired texture, then reduce further if too liquid.",
-        "Adjust seasoning at the end of cooking with a little sugar only if the acidity is too pronounced."
-      ],
-      "chemistry": [
-        "Slow cooking evaporates water from the tomatoes and concentrates natural glutamate, enhancing umami flavour.",
-        "The acidity of the tomato softens over time and with fat, resulting in a rounder sauce."
       ]
     },
     "passata": {
@@ -857,6 +866,61 @@
         }
       ]
     },
+    "pain-de-mie": {
+      "title": "Soft sandwich bread",
+      "intro": "For one Matfer Exoglass pain de mie pan (long rectangular, open — no lid; ~500 g flour). A milk formula: white, soft crumb — the loaf for a [croque-monsieur](croque-monsieur). Flour T45 or T55 only; no durum rimacinata semolina.",
+      "steps": [
+        "Yeast: dissolve 10–12 g fresh yeast (or 4–5 g dry yeast) in 280–300 ml warm whole milk.",
+        "Dough: mix 500 g wheat flour T45 or T55, 20–25 g sugar and 8–10 g salt. Add the milk and yeast; knead. Work in 40–50 g soft unsalted butter; knead until smooth and elastic. Optional: 1 egg for a richer crumb — it stays white.",
+        "First rise: cover and leave until doubled at room temperature.",
+        "Shaping: degas, form a log to fit the pan. Exoglass is non-stick; a thin butter film is enough. Bake open — this mold has no lid.",
+        "Second rise: leave until the dough is about 1 cm from the rim.",
+        "Bake: 180–190 °C, 30–40 min, open. The top will dome slightly — the honest shape of this open pan.",
+        "Unmold and cool on a rack before slicing."
+      ],
+      "chemistry": [
+        "Milk hydrates and brings lactose and proteins: a whiter, more tender crumb than water alone.",
+        "Butter coats the gluten: fine crumb, soft crust. Yeast lifts the dough; the oven sets the structure.",
+        "T45/T55 flour (soft wheat): white and soft. Rimacinata semolina (durum) yellows and firms the crumb — keep it for pasta."
+      ],
+      "tip": {
+        "title": "Pan and flour",
+        "description": "Matfer Exoglass pain de mie pan (long rectangular, non-stick composite, no lid), made in France. Milk for whiteness and softness. No rimacinata semolina — T45 or T55 only.",
+        "steps": [
+          "A thin butter film in the pan if needed; bake open — the top domes a little.",
+          "For [croque-monsieur](croque-monsieur): slice the next day, when the crumb has set."
+        ]
+      }
+    },
+    "croque-monsieur": {
+      "title": "Croque-monsieur",
+      "intro": "Serves 2. A Paris café classic: buttered [pain de mie](pain-de-mie), white ham, Gruyère, a coat of [béchamel](sauce-bechamel), then gratinéed until golden. It appeared in the early twentieth century; the [croque-madame](croque-madame) is the same sandwich crowned with a fried egg.",
+      "steps": [
+        "Béchamel: make a short [béchamel](sauce-bechamel) — 20 g [butter](beurre), 20 g flour, 200 ml hot [milk](lait). Cook until it coats a spoon. Salt, pepper, a grating of nutmeg. Keep warm.",
+        "Bread: 4 slices of [pain de mie](pain-de-mie). Butter one face of each slice. On the unbuttered faces, spread a thin layer of béchamel.",
+        "Assembly: on two slices, lay a slice of white ham, then grated Gruyère (or Emmental). Close with the other two slices, buttered side out.",
+        "Cooking: medium pan, 2 to 3 minutes per side until golden, or oven 200 °C about 10 minutes. Nap the top with the remaining béchamel and Gruyère; gratiné 3 to 5 minutes until golden and bubbling.",
+        "Serving: cut in half on the diagonal. Serve at once — a croque waits poorly."
+      ],
+      "chemistry": [
+        "Butter on the outside browns the bread by [Maillard reaction](reaction-maillard); inside, béchamel keeps the crumb from drying and binds the cheese.",
+        "Gruyère melts without oiling much; too much cheese without sauce, and the top burns before the centre is hot.",
+        "A béchamel that is too thin leaks; too thick, it will not gratiné. It should coat the spoon."
+      ]
+    },
+    "croque-madame": {
+      "title": "Croque-madame",
+      "intro": "Serves 2. The same base as the [croque-monsieur](croque-monsieur) — [pain de mie](pain-de-mie), ham, Gruyère, [béchamel](sauce-bechamel) — with a fried egg on top. The « madame » comes from the hat the yolk forms.",
+      "steps": [
+        "Croque: prepare two [croques-monsieur](croque-monsieur) through browning and gratin. Keep them warm.",
+        "Eggs: in a buttered pan over medium-low heat, crack 2 eggs. Cook sunny-side up — white set, yolk still runny. Salt very lightly.",
+        "Plating: set a fried egg on each croque. Serve at once, with a simple salad if you like."
+      ],
+      "chemistry": [
+        "The fried egg adds fat and a runny yolk that sauces the bite; overcooked, the yolk sets and loses that role.",
+        "The croque must already be hot and gratinéed: the egg only crowns it — it should not wait on a lukewarm sandwich."
+      ]
+    },
     "vol-au-vent-champignons-paris": {
       "title": "Seafood vol-au-vent",
       "intro": "A seafood vol-au-vent with prawns and mussels, plus optional scallops, in a sauce based on shallot, butter, white wine and creme fraiche.",
@@ -871,6 +935,32 @@
       "chemistry": [
         "Reducing the white wine concentrates aroma and balances seafood salinity with acidity.",
         "Creme fraiche adds fat and body to bind the sauce; filling at the last minute helps keep the pastry crisp."
+      ]
+    },
+    "souffle-au-fromage": {
+      "title": "Cheese soufflé",
+      "intro": "Serves 6 — one soufflé mold. Cream-[milk](lait) base bound with cornstarch, melted Comté, yolks like a pastry cream, whites at half the weight of the base. Mold buttered twice. Bain-marie. Serve at once.",
+      "steps": [
+        "Oven: 180 °C, no fan, to start. Melt 10 g [butter](beurre). Butter the mold bottom to top in vertical strokes; chill; repeat. Do not touch the sides again.",
+        "Base: heat 300 ml [cream](creme) and half of 100 ml milk. Slake 30 g cornstarch in the remaining milk; stir in. Add 400 g grated Comté (Emmental if needed); melt gently.",
+        "Yolks: separate the eggs. Beat in the yolks off strong heat — pastry-cream spirit. Blend until smooth. Let cool to lukewarm.",
+        "Whites: weigh the base; slowly whip whites equal to half that weight (about 300–350 g), three pinches of salt — firm, not over-beaten.",
+        "Fold: first a little white to loosen the warm base, then the rest with a spatula, working from the center. Do not overwork.",
+        "Bake: fill the mold. Bain-marie, 200 °C, 35 min. Do not open. Serve at once: the soufflé falls."
+      ],
+      "chemistry": [
+        "Cornstarch binds cream and milk without a [roux](roux): a soft base, firm enough to carry the whites.",
+        "Whites at half the base weight dose the air: too little and it will not rise; too much and the foam collapses.",
+        "A lukewarm base and center folding keep the bubbles. The bain-marie cooks gently; opening the oven early collapses it."
+      ],
+      "figuresTitle": "Step by step",
+      "figures": [
+        { "caption": "Butter bottom to top in vertical strokes. Chill, then a second coat. Do not touch the sides again." },
+        { "caption": "Cream and milk, slaked cornstarch, Comté melted gently — no [roux](roux) béchamel." },
+        { "caption": "Yolks off strong heat: pastry-cream spirit. Blend until smooth." },
+        { "caption": "Whites: half the base weight, whipped slowly, three pinches of salt — firm, not over-beaten." },
+        { "caption": "Loosen first, then fold with a spatula from the center. Base lukewarm, not cold." },
+        { "caption": "Bain-marie, 200 °C, 35 min. Do not open. Serve at once." }
       ]
     },
     "amuse-bouche": {
@@ -921,7 +1011,7 @@
       ]
     },
     "carpaccio-dorade-salicorne": {
-      "title": "Sea bream carpaccio with lemon zest & samphire",
+      "title": "Sea bream carpaccio",
       "intro": "Serves 4. A very fresh sea bream carpaccio, thinly sliced, seasoned with lemon zest and extra virgin olive oil, finished with samphire for a marine, crisp note.",
       "steps": [
         "Fish: use very fresh gilthead sea bream or sea bream. Fillet the fish, remove the skin and all bones, then cut the flesh into very fine, even, almost translucent slices.",
@@ -1088,7 +1178,7 @@
       ]
     },
     "magret-canard-coulis-framboises": {
-      "title": "Duck magret with raspberry coulis",
+      "title": "Duck breast & raspberries",
       "intro": "Serves 4. Duck magret served pink, sliced and coated with a sharp raspberry coulis. Coulis: 300 g raspberries, 50 g sugar, 1 tablespoon lemon juice, 1 tablespoon water if needed.",
       "steps": [
         "Raspberry coulis: blend 300 g fresh or frozen raspberries with 50 g sugar and 1 tablespoon lemon juice until smooth. Pass through a sieve to remove the seeds. Adjust the texture with 1 tablespoon water if too thick; keep warm.",
@@ -1139,7 +1229,7 @@
       ]
     },
     "risotto-safran-magret-canard-orange": {
-      "title": "Risotto with duck magret à l'orange",
+      "title": "Risotto with duck magret",
       "intro": "Serves 4. Natural saffron carnaroli risotto served with slices of duck magret and an orange sauce. The dish balances the richness of the duck, the creamy softness of the risotto, and the bright acidity of orange.",
       "steps": [
         "Prepare the orange sauce: melt 100 g sugar to a blond caramel, then gradually add 200 ml freshly squeezed orange juice. Reduce gently until coating, then add a little finely grated zest if you like.",
@@ -1246,39 +1336,6 @@
         "A very hot oven and a short bake cook the outside before the centre reaches setting temperature."
       ]
     },
-    "oeufs-a-la-neige": {
-      "title": "Œufs à la neige",
-      "intro": "Serves 4. A French classic, also called floating islands: poached mounds of whipped whites on a crème anglaise. A thread of caramel. The poaching milk becomes the custard. Make the cream ahead, chilled; poach the snows at the last moment, or keep them warm.",
-      "steps": [
-        "Whites: separate 4 very fresh eggs. Whip the 4 whites with a pinch of salt. Add 40 g sugar (2 tablespoons) gradually. Beat until very firm: to check, turn the bowl upside down — the whites must not move.",
-        "Milk: flatten a vanilla pod, split it, scrape the seeds. Heat 50 cl milk with the seeds and the pod to 80–85 °C, covered. The milk shivers; it does not boil.",
-        "Poach: shape quenelles with two spoons, slip them into the milk. 2 minutes on one side, turn, 2 minutes on the other. They swell. Drain on a cloth. The milk stays — it is the base of the crème anglaise.",
-        "Crème anglaise: [blanchir the yolks](blanchir-les-jaunes) — whisk the 4 yolks with 60 g sugar (3 tablespoons), without adding much air. Pour in the hot milk gradually. Return to a low heat to 82–84 °C, coating the back of the spoon. Do not boil — overcook and it splits. Strain. Cool.",
-        "Caramel: as for the [crème caramel](creme-caramel) — pour 2 tablespoons water (30 g) over 80 g sugar. Do not stir. Blond amber.",
-        "To serve: a pool of cold crème anglaise, the snows on top, a thread of caramel. Toasted flaked almonds, if you like."
-      ],
-      "chemistry": [
-        "The proteins of the whites (ovalbumin) denature under the whisk and trap air. Sugar holds the water: a firm snow.",
-        "At 80–85 °C the surface proteins set: the foam holds without collapsing. At a boil the bubbles burst.",
-        "The yolks, at 82–84 °C, bind the milk: lecithin, gentle coagulation. Past 85 °C it splits.",
-        "The caramel, as for the crème caramel: sugar pushed without stirring. One crystal restarts the whole recrystallisation."
-      ],
-      "figuresTitle": "Step by step",
-      "figures": [
-        {
-          "caption": "Firm whites: a pinch of salt, 40 g sugar added gradually. Bowl upside down, they do not move."
-        },
-        {
-          "caption": "Quenelles in milk at 80–85 °C. 2 minutes each side. The milk does not boil; it will make the crème anglaise."
-        },
-        {
-          "caption": "Yolks and milk to 82–84 °C: coating the back of the spoon. Past that, it splits."
-        },
-        {
-          "caption": "Cold crème anglaise, the snows on top, a thread of blond caramel. As for the crème caramel: do not stir the sugar."
-        }
-      ]
-    },
     "pot-au-feu": {
       "title": "Pot-au-feu",
       "intro": "Serves 6 to 8. Classic French bourgeois dish: beef cuts (shank, chuck, brisket) and marrow bones simmered slowly with carrots, leeks, turnips, celery and onions in a broth flavoured with bouquet garni. Slow cooking for 3 to 4 hours to achieve tender meat and rich broth. Traditionally served with vegetables and bread, but also pairs beautifully with gnocchi for a modern variation.",
@@ -1308,10 +1365,10 @@
       "steps": [
         "The name: on 17 December 1864, at the Théâtre des Variétés, La Belle Hélène fills the house. This is not Homer's Helen — it is the Paris farce. Escoffier, still young, gives the dessert the title of the operetta. The pear, the ice cream, the scalding chocolate: three temperatures, one gesture.",
         "Pears: 4 firm Williams, not too ripe. Peel, keeping the stem. Core from the base. Rub with lemon at once — without acid they brown.",
-        "Syrup: 1 litre water, 200 g sugar, 1 split vanilla pod, the juice of half a lemon. Bring to a simmer.",
+        "Syrup: 600 ml water, 300 g sugar, 1 split vanilla pod, the juice of one lemon. Bring to a simmer.",
         "Poach: lower the pears in. 20 to 25 minutes, a blade goes in, they still hold. Cool in the syrup — they take the vanilla.",
         "Chocolate sauce: melt 120 g dark chocolate (70%) with 12 cl crème fleurette and 1 spoon of the syrup, over a bain-marie. Keep hot: it must reach the table scalding.",
-        "To serve: a drained pear, a scoop of vanilla ice cream beside it. Spoon the chocolate in front of the guest. Toasted flaked almonds."
+        "To serve: a drained pear, a scoop of vanilla ice cream beside it. Spoon the chocolate in front of the guest. Flaked almonds in the oven for 5 minutes, until just golden."
       ],
       "chemistry": [
         "Lemon holds back polyphenol oxidase: without acid the flesh browns in air.",
@@ -1329,6 +1386,52 @@
         {
           "caption": "Chocolate and cream over a bain-marie. Scalding at the table, over the ice: hot over cold."
         }
+      ]
+    },
+    "histoire-mayonnaise": {
+      "title": "Mayonnaise",
+      "intro": "The story people tell. Not a proof. In 1756 the French fleet and the duc de Richelieu's troops take Mahón, in Menorca. A sauce of egg yolk and oil comes back with them. It is called mahonnaise, then mayonnaise.",
+      "steps": [
+        "The account: the Seven Years' War. Mahón falls. The harbour sauce returns to France with the officers. The name slips: mahonnaise, mayonnaise.",
+        "It is not proof. Other origins are argued. Moyeu: the old French word for egg yolk. Bayonne: bayonnaise. Manier: the gesture that builds the sauce. Nobody can settle it.",
+        "The house sauce is made here: [homemade mayonnaise](mayonnaise-fait-maison). [Aïoli](aioli) is the Provençal cousin, with garlic, in a mortar."
+      ],
+      "chemistry": [
+        "It is an emulsion: oil in water, held by the yolk. Lecithin sits between the two and keeps the droplets from joining.",
+        "The oil goes in drop by drop at first. The droplets stay small. Poured in at once, the emulsion breaks.",
+        "It stays stable, glossy, pale. In Mahón the local oil is olive oil. Nobody can say what was in the bowl that day."
+      ]
+    },
+    "histoire-escoffier-brigade": {
+      "title": "Escoffier & the kitchen brigade",
+      "intro": "Auguste Escoffier is born in 1846 at Villeneuve-Loubet, near Nice. At about thirteen he starts as an apprentice in his uncle's restaurant in Nice. He works in Paris, then as an army cook during the war of 1870. With César Ritz: the Savoy in London, in 1890; the Ritz in Paris, in 1898; the Carlton in London. He writes Le Guide culinaire (1903), Le Livre des menus (1912), Ma Cuisine (1934). Légion d'honneur in 1920. He dies in 1935, at Monte-Carlo.",
+      "steps": [
+        "Before him, one cook takes a dish from start to end. Escoffier splits the work, on the model of the army. Each station does one task. Service is faster, and quieter. Less shouting. Less drinking in the kitchen.",
+        "He shortens the menu. He codifies the mother sauces, on the ground laid by Carême: [béchamel](sauce-bechamel), [velouté](sauce-veloute), [espagnole](sauce-espagnole), [hollandaise](sauce-hollandaise), and tomato sauce.",
+        "The brigade: the chef de cuisine commands. The sous-chef seconds him. Then the stations — saucier, rôtisseur, grillardin, friturier, poissonnier, entremétier, potager, garde-manger, pâtissier. The tournant relieves the others. The commis learns. The plongeur washes. The aboyeur, also called the expéditeur, calls the orders at the pass."
+      ],
+      "chemistry": [
+        "One station, one task. The dish moves from hand to hand, in the order of the fire: potager, saucier, rôtisseur, grill, fish, then the pass.",
+        "The chef does not do everything. He holds the pace, the taste, the send.",
+        "Less running about, less shouting: each person knows what is in their hands."
+      ],
+      "figuresTitle": "The brigade",
+      "figures": [
+        { "caption": "Chef de cuisine. He commands the brigade. The tallest toque: the last word on taste and the send." },
+        { "caption": "Sous-chef. He seconds the chef. He holds a station, or the pass, when needed." },
+        { "caption": "Saucier. Sauces and sautés. Often the station closest to the chef." },
+        { "caption": "Rôtisseur. Roasts, and, in many brigades, braises." },
+        { "caption": "Grillardin. The grill. Meat and fish marked over a hot fire." },
+        { "caption": "Friturier. Frying. The basket comes out as soon as it is golden." },
+        { "caption": "Poissonnier. Fish: court-bouillon, poaching, fish sauces." },
+        { "caption": "Entremétier. Vegetables, eggs, starches. What goes alongside." },
+        { "caption": "Potager. Soups." },
+        { "caption": "Garde-manger. The cold side: terrines, salads, cold plates." },
+        { "caption": "Pâtissier. Pastry and desserts, a little apart from the hot brigade." },
+        { "caption": "Tournant. He relieves the others. He must be able to hold several stations." },
+        { "caption": "Commis. The junior cook. He learns a station, he preps, he assists." },
+        { "caption": "Plongeur. The sink. Pots and plates: without him, the rest stops." },
+        { "caption": "Aboyeur. He calls the orders at the pass. In Escoffier's time he is also called the expéditeur." }
       ]
     },
     "cavatelli-pesto": {
@@ -1415,7 +1518,7 @@
       "title": "Linguine ai frutti di mare",
       "intro": "Serves 4. Bronze-cut linguine, 2 scallops and 3 prawns per person, baby octopus (poulpettes). Sauce: [passata](passata) built on a prawn bisque. No Parmigiano — finish with pan grattato. Oval platter — copper or stainless — cooking and serving.",
       "steps": [
-        "Seafood: 8 scallops (2 per person), 12 prawns (3 per person), 300 g baby octopus (poulpettes). Peel the prawns keeping heads and shells for the bisque — as for [Crevettes Provençales](gambas-provencales-pastis); remove the vein. Pat the scallops dry. Rinse and dry the poulpettes.",
+        "Seafood: 8 scallops (2 per person), 12 prawns (3 per person), 300 g baby octopus (poulpettes). Peel the prawns keeping heads and shells for the bisque — as for [Provençal prawns with pastis](gambas-provencales-pastis); remove the vein. Pat the scallops dry. Rinse and dry the poulpettes.",
         "Bisque: in a pan, [olive oil](huile), heads and shells 3 to 4 minutes over medium heat. 1 shallot, 1 garlic clove. Cover with 400 ml water. Simmer 15 to 20 minutes. Strain, pressing well — an iodised, napping jus.",
         "Pan grattato: 60 g dried breadcrumbs. Dry pan or with 1 tablespoon olive oil, medium heat, until golden and crisp. Reserve — no Parmigiano.",
         "Searing: 35 cm oval platter, copper or stainless, or a sauté pan. Very hot olive oil, 2 sliced garlic cloves, 30 seconds. Scallops 1 minute per side, prawns 1 minute per side, poulpettes 2 to 3 minutes. Reserve.",
@@ -1507,6 +1610,24 @@
         }
       ]
     },
+    "risotto-noix-saint-jacques": {
+      "title": "Scallop risotto",
+      "intro": "Serves 4. Carnaroli risotto with white wine, moistened with a vegetable stock — carrots, onions, bay, rosemary — topped with scallops just seared. Two scallops per person.",
+      "steps": [
+        "Scallops: 8 noix (2 per person). Pull off the small side muscle. If any coral remains, detach it and set it aside. Pat very dry. See the [scallop ravioli](ravioli-saint-jacques).",
+        "Vegetable stock: 1.2 litres water, 2 carrots, 1 onion, 1 bay leaf, 1 sprig of rosemary, pepper and salt. Simmer 20 minutes, strain. Keep it very hot.",
+        "Risotto: sweat 1 [sliced shallot](emincer) in a drizzle of [olive oil](huile). Add 400 g carnaroli rice, toast 1 to 2 minutes. Deglaze with 12 cl dry white wine, until absorbed.",
+        "Cooking: add the hot vegetable stock gradually, ladle by ladle, stirring. 18 to 20 minutes in all — creamy, still slightly al dente.",
+        "Sear: a very hot pan, a drizzle of oil. The scallops, 1 minute per side, just set and browned. Salt, pepper. The coral, if there is any, 20 seconds at the end.",
+        "Finish: off the heat, mount with 60 g cold French butter in pieces and 40 g grated Parmigiano Reggiano — enough to bind, not enough to cover the iodine. Zest of one lemon, salt, white pepper.",
+        "Plating: the risotto, the scallops on top, a little chopped flat-leaf parsley. Serve at once."
+      ],
+      "chemistry": [
+        "A scallop weeps as soon as it goes past a minute per side: it tightens and loses its sweetness.",
+        "Pat dry before the hot pan: surface water blocks the [Maillard reaction](reaction-maillard).",
+        "Carnaroli rice releases starch; butter, off the heat, forms the emulsion. The cheese stays discreet so it does not mask the scallop."
+      ]
+    },
     "risotto-aux-truffes": {
       "title": "Truffle risotto",
       "intro": "Serves 4. Carnaroli risotto finished with butter and Parmigiano Reggiano, scented with black truffle. The truffle goes in off the heat — grated or shaved — to keep its volatile perfume.",
@@ -1541,7 +1662,7 @@
       ]
     },
     "gambas-provencales-pastis": {
-      "title": "Crevettes Provençales",
+      "title": "Provençal prawns with pastis",
       "intro": "Serves 4. Four very large gambas — langoustine size — per plate, head and tail on, cooked with garlic, parsley and pastis. Beside them: grenaille potatoes cut in half, well done, 4 minutes per side in the sauté pan, very hot extra-virgin olive oil. Cherry tomatoes with their leaves. Minimal plating.",
       "steps": [
         "Grenaille: wash 8 to 12 small grenaille potatoes, cut them in half. Very hot sauté pan, extra-virgin olive oil. Lay the halves cut-side down, 4 minutes per side, until well done and golden. Salt. Set aside.",
@@ -1933,6 +2054,58 @@
         "The fat from the foie gras partially renders during cooking and flavours the meat and sauce, adding great richness.",
         "Reducing the Madeira concentrates its sugars and aromas, giving a syrupy, intense sauce."
       ]
+    },
+    "conserves-aubergines": {
+      "title": "Eggplants in vinaigrette",
+      "intro": "Serves 4. Grilled or sautéed eggplants, dressed with a vinaigrette — olive oil, vinegar, garlic, herbs. Same-day dish, kept cold. They can go into a Le Parfait Super 250 ml terrine jar for two or three days in the fridge — not a long keep.",
+      "steps": [
+        "Ingredients: 800 g to 1 kg firm eggplants, olive oil, wine vinegar, mustard (optional), garlic, salt, pepper, fresh herbs — parsley, basil or mint. One or two Le Parfait Super 250 ml terrine jars if keeping cold.",
+        "Cut the eggplants into one-centimetre slices, or into cubes. Salt lightly, leave to weep ten minutes, pat dry.",
+        "Grill or sauté in olive oil until golden and tender.",
+        "Vinaigrette: emulsify olive oil and vinegar — three to one — a touch of mustard if you like, minced garlic, salt, pepper.",
+        "Dress the eggplants while still warm. Scatter chopped herbs. Taste.",
+        "Serve at once, or pack into the Le Parfait jar and keep in the fridge two or three days."
+      ],
+      "chemistry": [
+        "Heat softens the flesh; the acidic vinaigrette holds and flavours it.",
+        "Oil carries the garlic and herbs; vinegar cuts the richness of the eggplant.",
+        "Cold only: no sterilisation, no long keeping."
+      ],
+      "tip": {
+        "title": "Remember: warm",
+        "description": "Dress while warm: the flesh drinks the vinaigrette. Cold, it takes almost nothing.",
+        "steps": [
+          "Do not drown — just coat.",
+          "Herbs at the end, so they stay bright.",
+          "In the jar, always in the fridge."
+        ]
+      }
+    },
+    "conserves-piments-rouges": {
+      "title": "Roasted red peppers",
+      "intro": "Red peppers, grilled, peeled, in olive oil. For 2 or 3 Le Parfait Super 250 ml terrine jars.",
+      "steps": [
+        "Ingredients: 1 to 1.5 kg fleshy red peppers, olive oil, garlic, thyme or bay (optional). Clean, dry Le Parfait Super 250 ml terrine jars, new rubber seals.",
+        "Grill over a flame, under a broiler, or in a very hot oven until the skin is blackened and blistered all over.",
+        "Slip them at once into a bowl, cover. Rest ten to fifteen minutes: the steam loosens the skin.",
+        "Peel off the burned skin, remove stem and seeds. Cut into strips or leave in large pieces.",
+        "In the bottom of each jar: a thin film of oil, a garlic clove, a sprig of thyme or a bay leaf. Pack the peppers, cover with oil until the air is gone. Close the Le Parfait clip, seal seated properly.",
+        "Keep in the fridge, always under oil. No water-bath sterilisation: eat within two to three weeks once opened — and fairly soon even while closed."
+      ],
+      "chemistry": [
+        "The blackened skin lifts away: discard the burn, keep the soft flesh.",
+        "Oil blocks air; it does not sterilise. Without a water bath, the preserve is fragile — cold and a full oil cover are the rule.",
+        "Garlic and herbs perfume; they do not lengthen keeping time."
+      ],
+      "tip": {
+        "title": "Remember: under the oil",
+        "description": "As soon as a piece emerges, it oxidises and spoils. Always a finger of oil above.",
+        "steps": [
+          "After each serving, restore the oil blanket.",
+          "Keep cold, away from light.",
+          "If the smell is off or the oil cloudy: discard."
+        ]
+      }
     }
   }
 }

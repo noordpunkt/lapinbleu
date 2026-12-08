@@ -33,7 +33,7 @@ export default async function SommairePage({ params }: Props) {
               return (
               <section key={section.id} id={section.id} className="scroll-mt-28">
                 <h2
-                  className={`${bodoniBook.className} mb-5 flex items-center gap-3 font-normal text-[clamp(1.5rem,4vw,2.25rem)] leading-none text-white uppercase print:mb-4 print:font-sans print:text-xl print:font-black print:tracking-tight print:text-black`}
+                  className={`${bodoniBook.className} mb-5 flex items-center gap-3 font-normal text-[clamp(1.5rem,4vw,2.25rem)] leading-none text-white print:mb-4 print:font-sans print:text-xl print:font-black print:tracking-tight print:text-black`}
                 >
                   {swatch ? (
                     <span

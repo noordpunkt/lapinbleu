@@ -81,7 +81,9 @@ export function IngredientPage({
                 ? "flex flex-col gap-8"
                 : ingredient.figures.length === 1
                   ? "flex justify-center"
-                  : "grid grid-cols-3 gap-3 sm:gap-4"
+                  : ingredient.figures.length > 6
+                    ? "grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5"
+                    : "grid grid-cols-3 gap-3 sm:gap-4"
             }
           >
             {ingredient.figures.map((figure, i) => {
@@ -100,7 +102,9 @@ export function IngredientPage({
                           ? "h-[120px] sm:h-[150px] md:h-[180px]"
                           : ingredient.figures!.length === 1
                             ? "h-[140px] sm:h-[160px]"
-                            : "h-[88px] sm:h-[100px]"
+                            : ingredient.figures!.length > 6
+                              ? "h-[150px] sm:h-[170px] md:h-[190px]"
+                              : "h-[88px] sm:h-[100px]"
                     }`}
                   >
                     <Image
@@ -119,7 +123,9 @@ export function IngredientPage({
                           ? "mt-2.5 text-[13px] leading-snug text-center max-w-[420px] md:max-w-[720px]"
                           : figuresAsHero
                             ? "mt-2 text-[11px] sm:text-[12px] leading-snug text-center"
-                            : "mt-1.5 text-[10px] leading-snug text-center"
+                            : ingredient.figures!.length > 6
+                              ? "mt-2 text-[12px] sm:text-[13px] leading-snug text-center"
+                              : "mt-1.5 text-[10px] leading-snug text-center"
                       }
                       style={{ color: "var(--sauce-muted)" }}
                     >
