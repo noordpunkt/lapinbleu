@@ -1388,6 +1388,37 @@
         }
       ]
     },
+    "pate-de-coing": {
+      "title": "Pâte de coing – Cubitos de membrillo",
+      "intro": "For 2 medium quinces, about 500 to 600 g. Quince paste, cubitos de membrillo: cook the quinces in water, weigh the purée, add exactly the same weight of sugar and the juice of one lemon. Spread it, dry it, cut it into cubes, roll them in sugar.",
+      "steps": [
+        "Quinces: wash 2 quinces. Cut them into pieces, remove the core and the seeds. Leave the skin on.",
+        "Cooking: cover them with water in a saucepan. 25 to 35 minutes, until they are very tender.",
+        "Purée: drain well, then blend to a fine purée.",
+        "Sugar: weigh the purée. Add exactly the same weight of sugar. 400 g of purée, 400 g of sugar.",
+        "Lemon: add the juice of one lemon.",
+        "Reducing: medium-low heat, stir constantly, 30 to 50 minutes. The paste thickens, darkens, and pulls away from the pan.",
+        "The dish: spread it in a dish lined with baking paper, about 1.5 to 2 cm thick.",
+        "Drying: cool and dry for 24 to 48 hours. Cut into small cubes, roll them in sugar, then dry a little longer, until they are not sticky."
+      ],
+      "chemistry": [
+        "Quince is rich in pectin. With an equal weight of sugar and the acid of the lemon, it sets: that is what holds the cube.",
+        "As much sugar as purée. The sugar binds the water. With less sugar, the paste stays soft and sticky.",
+        "When the mass pulls away from the pan, the water has gone. As it dries, the sugar on the surface takes the moisture that remains: the cubes stop sticking."
+      ],
+      "figuresTitle": "Step by step",
+      "figures": [
+        {
+          "caption": "Wash, cut, remove the core and the seeds. Leave the skin on. Cover with water, 25 to 35 minutes, until very tender."
+        },
+        {
+          "caption": "Drain, blend. Weigh. The same weight of sugar, and the juice of one lemon. Stir until the paste pulls away."
+        },
+        {
+          "caption": "Spread 1.5 to 2 cm thick. Dry 24 to 48 hours. Cut into cubes, roll in sugar, dry until they are not sticky."
+        }
+      ]
+    },
     "histoire-mayonnaise": {
       "title": "Mayonnaise",
       "intro": "The story people tell. Not a proof. In 1756 the French fleet and the duc de Richelieu's troops take Mahón, in Menorca. A sauce of egg yolk and oil comes back with them. It is called mahonnaise, then mayonnaise.",

@@ -2354,6 +2354,37 @@ export const ingredients: Ingredient[] = [
     pageNumber: 94,
   },
   {
+    id: "pate-de-coing",
+    slug: "pate-de-coing",
+    sectionId: "desserts",
+    title: "Pâte de coing – Cubitos de membrillo",
+    intro: "Pour 2 coings moyens, environ 500 à 600 g. Pâte de coing, cubitos de membrillo : on cuit les coings à l'eau, on pèse la purée, on ajoute exactement le même poids de sucre et le jus d'un citron. On étale, on sèche, on coupe en dés, on roule dans le sucre.",
+    steps: [
+      "Coings : laver 2 coings. Les couper en morceaux, ôter le cœur et les pépins. La peau reste.",
+      "Cuisson : les couvrir d'eau dans une casserole. 25 à 35 minutes, jusqu'à ce qu'ils soient très tendres.",
+      "Purée : bien égoutter, puis mixer en une purée fine.",
+      "Sucre : peser la purée. Ajouter exactement le même poids de sucre. 400 g de purée, 400 g de sucre.",
+      "Citron : ajouter le jus d'un citron.",
+      "Réduction : feu moyen-doux, remuer sans arrêt, 30 à 50 minutes. La pâte épaissit, fonce, et se détache de la casserole.",
+      "Moule : étaler dans un plat chemisé de papier cuisson, sur 1,5 à 2 cm d'épaisseur.",
+      "Séchage : laisser refroidir et sécher 24 à 48 heures. Couper en petits cubes, les rouler dans du sucre, puis sécher encore un peu, jusqu'à ce qu'ils ne collent plus.",
+    ],
+    chemistry: [
+      "Le coing est riche en pectine. Avec le sucre, poids pour poids, et l'acide du citron, elle prend : c'est ce qui tient le cube.",
+      "Autant de sucre que de purée. Le sucre lie l'eau. Moins de sucre, la pâte reste molle et colle.",
+      "Quand la masse se détache du fond, l'eau est partie. Au séchage, le sucre en surface prend l'humidité qui reste : les cubes ne collent plus.",
+    ],
+    illustration: "none",
+    image: "/images/Pate-De-Coing.png",
+    figures: [
+      { src: "/images/Pate-De-Coing-Cuire.png" },
+      { src: "/images/Pate-De-Coing-Pate.png" },
+      { src: "/images/Pate-De-Coing-Des.png" },
+    ],
+    figuresStacked: true,
+    pageNumber: 95,
+  },
+  {
     id: "histoire-mayonnaise",
     slug: "histoire-mayonnaise",
     sectionId: "histoire",
@@ -2371,7 +2402,7 @@ export const ingredients: Ingredient[] = [
     ],
     illustration: "none",
     image: "/images/Histoire-Mayonnaise.png",
-    pageNumber: 95,
+    pageNumber: 96,
   },
   {
     id: "histoire-escoffier-brigade",
@@ -2408,7 +2439,7 @@ export const ingredients: Ingredient[] = [
       { src: "/images/Brigade-Plongeur.png" },
       { src: "/images/Brigade-Aboyeur.png" },
     ],
-    pageNumber: 96,
+    pageNumber: 97,
   },
   {
     id: "conserves-aubergines",
@@ -2440,7 +2471,7 @@ export const ingredients: Ingredient[] = [
     },
     illustration: "none",
     image: "/images/Aubergines-Conserves.png",
-    pageNumber: 97,
+    pageNumber: 98,
   },
   {
     id: "conserves-piments-rouges",
@@ -2472,6 +2503,6 @@ export const ingredients: Ingredient[] = [
     },
     illustration: "none",
     image: "/images/Piments-Rouges-Conserves.png",
-    pageNumber: 98,
+    pageNumber: 99,
   },
 ];
