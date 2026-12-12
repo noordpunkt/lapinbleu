@@ -2357,7 +2357,7 @@ export const ingredients: Ingredient[] = [
     id: "pate-de-coing",
     slug: "pate-de-coing",
     sectionId: "desserts",
-    title: "Pâte de coing – Cubitos de membrillo",
+    title: "Pâte de coing",
     intro: "Pour 2 coings moyens, environ 500 à 600 g. Pâte de coing, cubitos de membrillo : on cuit les coings à l'eau, on pèse la purée, on ajoute exactement le même poids de sucre et le jus d'un citron. On étale, on sèche, on coupe en dés, on roule dans le sucre.",
     steps: [
       "Coings : laver 2 coings. Les couper en morceaux, ôter le cœur et les pépins. La peau reste.",
